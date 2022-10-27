@@ -5,7 +5,7 @@ Uma definição simples de uma wiki é um página web que geralmente permite sua
 
 # quais os principais softwares que utilizam wiki ?
 ## 
-* CitiWiki.
+
 * Cliki.
 * DokuWiki.
 * Instiki.
