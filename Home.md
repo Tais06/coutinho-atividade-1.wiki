@@ -15,11 +15,11 @@ Uma definição simples de uma wiki é um página web que geralmente permite sua
  
 # quais os principais sites wiki
 ## 
-Wikipédia.
-Wikisource.
-Wikiversidade.
-Wikilivros.
-Wikinotícias.
-Wikiquote.
-Wikicionário.
-Commons.
+* Wikipédia.
+* Wikisource.
+* Wikiversidade.
+* Wikilivros.
+* Wikinotícias.
+* Wikiquote.
+* Wikicionário.
+* Commons.
